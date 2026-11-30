@@ -1,0 +1,14 @@
+{
+  "title": "Suumer US Local Events: weekly snapshot",
+  "upload_type": "dataset",
+  "description": "<p>The weekly index of Suumer's US local events data. This record archives the data card that describes the week's snapshot. The data itself, CSV and JSONL with one row per event date, is on <a href=\"https://github.com/suumer-app/suumer-us-events/releases\">GitHub Releases</a> and <a href=\"https://huggingface.co/datasets/suumer/us-local-events\">Hugging Face</a>.</p><p>Suumer is a free guide to what's on near you in the United States. CC BY 4.0: name Suumer and link <a href=\"https://suumer.com\">suumer.com</a>.</p>",
+  "creators": [{ "name": "Suumer" }],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": ["events", "local events", "things to do", "United States", "live music", "trivia nights", "open data"],
+  "related_identifiers": [
+    { "identifier": "https://huggingface.co/datasets/suumer/us-local-events", "relation": "isDescribedBy", "resource_type": "dataset" },
+    { "identifier": "https://suumer.com/api", "relation": "isDocumentedBy" }
+  ]
+}

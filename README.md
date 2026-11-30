@@ -1,17 +1,36 @@
+---
+license: cc-by-4.0
+pretty_name: Suumer US Local Events (weekly)
+language:
+- en
+tags:
+- events
+- local-events
+- things-to-do
+- united-states
+size_categories:
+- 100K<n<1M
+configs:
+- config_name: default
+  data_files: suumer-events.csv.gz
+---
+
 # Suumer US Local Events: weekly snapshot
 
-Every upcoming public event listed on [Suumer](https://suumer.com) on 2026-11-26: 897,432 dated events at 157,467 places in 15,034 towns across 53 states and territories, through 2029-11-26. Trivia nights, concerts, comedy, story times, markets, plays, classes and more.
+Every upcoming public event listed on [Suumer](https://suumer.com) on 2026-11-30: 917,780 dated events at 157,045 places in 15,012 towns across 53 states and territories, through 2029-11-30. Trivia nights, concerts, comedy, story times, markets, plays, classes and more.
 
 Suumer is a free guide to what's on near you in the United States. Each listing is checked against the venue's or organizer's own public page before it goes live. A fresh copy comes out every week.
 
 ## Download
 
-Newest files: [Releases, latest](https://github.com/suumer-app/suumer-us-events/releases/latest) (`suumer-events.csv.gz`, `suumer-events.jsonl.gz`). This week's: [snapshot-2026-11-26](https://github.com/suumer-app/suumer-us-events/releases/tag/snapshot-2026-11-26).
+Newest files: [Releases, latest](https://github.com/suumer-app/suumer-us-events/releases/latest) (`suumer-events.csv.gz`, `suumer-events.jsonl.gz`). This week's: [snapshot-2026-11-30](https://github.com/suumer-app/suumer-us-events/releases/tag/snapshot-2026-11-30).
 
 ## Files
 
 - `suumer-events.csv.gz`: one row per event date, comma-separated, UTF-8.
 - `suumer-events.jsonl.gz`: the same rows, one JSON object per line.
+
+The same files come out each week on [GitHub](https://github.com/suumer-app/suumer-us-events/releases/latest) and [Hugging Face](https://huggingface.co/datasets/suumer/us-local-events).
 
 | Column | What it holds |
 |---|---|

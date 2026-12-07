@@ -17,13 +17,13 @@ configs:
 
 # Suumer US Local Events: weekly snapshot
 
-Every upcoming public event listed on [Suumer](https://suumer.com) on 2026-11-30: 917,780 dated events at 157,045 places in 15,012 towns across 53 states and territories, through 2029-11-30. Trivia nights, concerts, comedy, story times, markets, plays, classes and more.
+Every upcoming public event listed on [Suumer](https://suumer.com) on 2026-12-07: 1,084,135 dated events at 163,792 places in 15,368 towns across 53 states and territories, through 2029-12-07. Trivia nights, concerts, comedy, story times, markets, plays, classes and more.
 
 Suumer is a free guide to what's on near you in the United States. Each listing is checked against the venue's or organizer's own public page before it goes live. A fresh copy comes out every week.
 
 ## Download
 
-Newest files: [Releases, latest](https://github.com/suumer-app/suumer-us-events/releases/latest) (`suumer-events.csv.gz`, `suumer-events.jsonl.gz`). This week's: [snapshot-2026-11-30](https://github.com/suumer-app/suumer-us-events/releases/tag/snapshot-2026-11-30).
+Newest files: [Releases, latest](https://github.com/suumer-app/suumer-us-events/releases/latest) (`suumer-events.csv.gz`, `suumer-events.jsonl.gz`). This week's: [snapshot-2026-12-07](https://github.com/suumer-app/suumer-us-events/releases/tag/snapshot-2026-12-07).
 
 ## Files
 
@@ -51,6 +51,8 @@ Descriptions, pictures, addresses and organizer details are left out on purpose:
 ## Licence
 
 [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/), granted in [Suumer's data terms](https://suumer.com/data-terms). Share it, study it, build on it. Name Suumer as the source and link [suumer.com](https://suumer.com), or each event's `suumer_url`.
+
+To cite it: Suumer, *Suumer US Local Events*, [doi.org/10.5281/zenodo.24678697](https://doi.org/10.5281/zenodo.24678697).
 
 Events change. Check the event's page before you go.
 
